@@ -18,6 +18,8 @@ function checkNumber(num) {
   }
 }
 
-console.log(checkNumber(10));
-console.log(checkNumber(-5));
-console.log(checkNumber(0));
+let abc = checkNumber(10);
+let abc2 = checkNumber(-5);
+let abc3 = checkNumber(0);
+
+console.log(abc, abc2, abc3);
