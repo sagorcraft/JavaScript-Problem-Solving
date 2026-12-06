@@ -27,7 +27,11 @@ function countFrequency(numbers) {
           counter++;
         }
       }
-      result.push(`${numbers[i]} occurs ${counter} times`);
+      //   result.push(`${numbers[i]} occurs ${counter} times`);
+      result.push({
+        number: numbers[i],
+        frequency: counter,
+      });
     }
   }
 
