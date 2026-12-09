@@ -1,19 +1,19 @@
-Problem 48 : Find Longest Consecutive Sequence
-একটি array দেওয়া থাকবে। তোমাকে array-এর মধ্যে সবচেয়ে বড় consecutive sequence-এর length বের করতে হবে।
+// Problem 48 : Find Longest Consecutive Sequence
+// একটি array দেওয়া থাকবে। তোমাকে array-এর মধ্যে সবচেয়ে বড় consecutive sequence-এর length বের করতে হবে।
 
-Consecutive মানে পরপর সংখ্যা। যেমন: 1, 2, 3, 4।
+// Consecutive মানে পরপর সংখ্যা। যেমন: 1, 2, 3, 4।
 
-Function:
-function findLongestConsecutive(numbers) {
-  // তোমার code
-}
+// Function:
+// function findLongestConsecutive(numbers) {
+//   // তোমার code
+// }
 
-Rules:
-1. for loop ব্যবহার করবে।
-2. Nested for loop ব্যবহার করতে পারবে।
-3. sort(), Set, Map ব্যবহার করবে না।
-4. Original array পরিবর্তন করা যাবে না।
-5. Consecutive sequence-এর length return করবে।
+// Rules:
+// 1. for loop ব্যবহার করবে।
+// 2. Nested for loop ব্যবহার করতে পারবে।
+// 3. sort(), Set, Map ব্যবহার করবে না।
+// 4. Original array পরিবর্তন করা যাবে না।
+// 5. Consecutive sequence-এর length return করবে।
 
 function findLongestConsecutive(numbers) {
   let longest = 0;
